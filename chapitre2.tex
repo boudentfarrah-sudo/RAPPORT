@@ -1,0 +1,82 @@
+\chapter{Les enjeux éthiques de l'intelligence artificielle}  
+
+
+\begin{figure}[tbph]
+	\centering
+	\caption{Les enjeux éthique de l'intelligence artificielle}
+	\label{fig:image1}
+	\includegraphics[width=.95\textwidth]{image1.png.jpeg}
+\end{figure}
+\section{Définition de l'éthique de l'AI}
+L'éthique de l'IA est l'ensemble des principes et des valeurs qui guident la conception, le déploiement et l'usage des systèmes d'IA pour qu'ils servent l'humain sans lui nuire. Elle se distingue du droit : l'éthique dit ce qui est souhaitable, le droit fixe ce qui est obligatoire et sanctionné.
+\subsection{Les principes fondamentaux}
+Bienfaisance : l'IA doit contribuer au bien-être des personnes et de la société.\\
+Non-malfaisance : elle ne doit pas causer de préjudice, physique, moral ou social.\\
+Autonomie : l'humain garde la maîtrise des décisions qui le concernent.\\
+Justice et équité : les bénéfices et les risques doivent être répartis équitablement, sans discrimination.\\
+Explicabilité : le fonctionnement et les décisions doivent pouvoir être compris et justifiés.
+\subsection{Les textes de référence}
+Les lignes directrices européennes pour une IA digne de confiance (2019) et les principes de l'OCDE (2019) ont posé les premiers repères, non contraignants. L'UNESCO a ensuite adopté en 2021 le premier cadre mondial, approuvé par ses 193 États membres. Enfin, le règlement européen sur l'IA (AI Act, 2024) rend ces principes obligatoires, avec une application progressive de 2025 à 2030.
+\section{Biais algorithmiques et discrimination}
+Un biais algorithmique est une erreur systématique qui conduit un système d'IA à traiter de manière injuste certains groupes de personnes. L'IA n'invente pas ces biais : elle les apprend dans les données et les reproduit à grande échelle.
+\subsection{Les origines des biais}
+Biais des données : les données d'entraînement reflètent les inégalités passées ou sous-représentent certains groupes (femmes, minorités, populations du Sud).\\
+Biais de conception : les choix des développeurs (variables retenues, objectif optimisé) peuvent favoriser un groupe sans intention de nuire.\\
+Biais d'usage : un système utilisé hors du contexte pour lequel il a été conçu produit des résultats faussés.
+\subsection{Des exemples marquants}
+Recrutement : Amazon a abandonné en 2018 un outil de tri de CV qui pénalisait les candidatures féminines, car il avait appris sur dix ans de recrutements majoritairement masculins.
+Justice : en 2016, une enquête de ProPublica a montré que le logiciel COMPAS, utilisé aux États-Unis pour évaluer le risque de récidive, surestimait ce risque pour les prévenus noirs.
+Plusieurs leviers permettent de réduire ces biais : des données plus diversifiées et représentatives, des audits réguliers des résultats par groupe, des équipes de développement plus diverses et un contrôle humain sur les décisions sensibles. L'AI Act autorise d'ailleurs, sous conditions strictes, le traitement de données sensibles dans le seul but de détecter et corriger les biais.
+\section{Protection des données personnelles et vie privée}
+personnelles et vie privée
+L'IA se nourrit de données, souvent personnelles : plus un système en collecte, plus il est performant, mais plus le risque pour la vie privée grandit. Concilier innovation et respect de la vie privée est donc un enjeu central.
+Les risques principaux
+Collecte massive : les grands modèles sont entraînés sur des milliards de textes et d'images collectés sur Internet, souvent sans le consentement des personnes concernées.
+Profilage : l'IA peut déduire d'informations banales des données sensibles (santé, opinions politiques, orientation sexuelle).
+Surveillance : la reconnaissance faciale et la vidéosurveillance intelligente permettent un suivi des personnes à grande échelle.
+\section{Le cadre juridique}
+\begin{table}[htbp]
+	\centering
+	\caption{Le cadre juridique de la protection des données face à l'IA}
+	\label{tab:cadre-juridique}
+	\renewcommand{\arraystretch}{1.3}
+	\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}X|}
+		\hline
+		\textbf{Texte} & \textbf{Territoire} & \textbf{Apport principal} \\
+		\hline
+		RGPD (2016, appliqué depuis 2018) & Union européenne & Consentement, minimisation des données, droit d'accès et d'effacement, droit de ne pas faire l'objet d'une décision entièrement automatisée \\
+		\hline
+		AI Act, article 5 (depuis février 2025) & Union européenne & Interdiction de la notation sociale, de la reconnaissance faciale par moissonnage non ciblé et de la reconnaissance des émotions au travail ou à l'école \\
+		\hline
+		AI Act, nouvelles interdictions (depuis le 2 décembre 2026) & Union européenne & Interdiction des systèmes de «~nudification~» et de génération de contenus intimes non consentis ou pédocriminels \\
+		\hline
+		Loi 09-08 (2009) & Maroc & Protection des données personnelles, déclaration ou autorisation préalable auprès de la CNDP \\
+		\hline
+	\end{tabularx}
+\end{table}
+Au Maroc, la CNDP a précisé en mars 2025 que les traitements d'IA utilisant des données personnelles relèvent pleinement de la loi 09-08, et a lancé des travaux en vue d'une délibération spécifique à l'IA. Avant les législatives du 23 septembre 2026, elle a aussi demandé que tout contenu produit par l'IA soit clairement signalé.
+\section{Transparence et explicabilité des algorithmes}
+Une décision automatisée n'est acceptable que si l'on peut savoir qu'une IA est intervenue et comprendre pourquoi elle a décidé ainsi. C'est le double objectif de la transparence et de l'explicabilité.\\
+Deux notions complémentaires\\
+• Transparence : informer sur l'existence et le fonctionnement général du système (données utilisées, finalité, limites). Exemple : signaler à un utilisateur qu'il parle à un chatbot.\\
+• Explicabilité : pouvoir justifier une décision précise de manière compréhensible. Exemple : expliquer à un client pourquoi son crédit a été refusé.
+\subsection{Le problème de la « boîte noire »}
+Les réseaux de neurones profonds, à la base de l'IA moderne, reposent sur des millions, voire des milliards de paramètres. Même leurs concepteurs ne peuvent pas toujours expliquer comment une décision particulière a été produite. Plus un modèle est performant, plus il tend à être opaque : c'est le dilemme entre performance et interprétabilité.
+\subsection{Ce qu'impose désormais le droit}
+Depuis le 2 août 2026, l'article 50 de l'AI Act oblige à informer les personnes qu'elles interagissent avec une IA, à marquer les contenus générés dans un format lisible par machine et à signaler les hypertrucages. Les systèmes génératifs déjà sur le marché avaient un délai jusqu'au 2 décembre 2026. Le RGPD prévoit en outre un droit à des informations utiles sur la logique d'une décision automatisée.
+\section{Responsabilité humaine et utilisation responsable}
+Une IA n'a pas de personnalité juridique : quand elle cause un dommage, la responsabilité revient toujours à des humains. La difficulté est de savoir lesquels, car de nombreux acteurs interviennent dans la chaîne.\\
+Qui est responsable ?\\
+Le concepteur répond de la qualité des données et de la sécurité du système. Le déployeur professionnel doit l'utiliser conformément à sa notice et assurer un contrôle humain. L'utilisateur final doit vérifier les résultats, et les autorités publiques fixent les règles et sanctionnent les abus.
+\subsection{Le principe du contrôle humain}
+Le contrôle humain (human in the loop) garantit qu'une personne compétente peut surveiller le système, comprendre ses résultats et, si besoin, l'arrêter ou passer outre sa décision. L'AI Act en fait une exigence pour les systèmes à haut risque et impose de confier ce contrôle à des personnes formées.
+\subsection{Vers une utilisation responsable}
+1.  Former : depuis février 2025, l'AI Act demande aux entreprises de favoriser la maîtrise de l'IA par leur personnel, par exemple en l'informant du risque d'« hallucinations » des outils génératifs.\\
+2.  Vérifier : ne jamais reprendre un résultat d'IA sans le contrôler, surtout dans les domaines médical, juridique ou scolaire.\\
+3.  Signaler : indiquer quand un contenu a été produit par l'IA.\\
+4.  Garder la décision finale : les choix qui affectent des vies (embauche, soins, justice) doivent rester humains.
+\section{Source}
+• Calendrier AI Act : ce qui s'applique, ce que l'omnibus reporte — ActuIA, 6 octobre 2026\\
+• Règlement (UE) 2026/1744 (omnibus IA) — EUR-Lex\\
+• Données, souveraineté et compétitivité : où se situe le Maroc ? — TelQuel, avril 2026\\
+• Élections 2026 : la CNDP fixe les règles — Le Matin
