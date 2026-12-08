@@ -1,0 +1,118 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\frenchsetup{ItemLabels=\textbullet}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{tocloft}
+\usepackage{float}
+\geometry{margin=2.5cm}
+\renewcommand{\labelitemi}{\textbullet}
+
+\begin{document}
+	
+	\begin{titlepage}
+		
+		
+		\begin{center}
+			
+			{\large UNIVERSITÉ IBN ZOHR}\\[0.3cm]
+			
+			{\large ÉCOLE NATIONALE DES TECHNOLOGIES AVANCÉES}\\[0.2cm]
+			
+			{\large ENTA -- DAKHLA}
+			
+			\vspace{1cm}
+			
+			\vspace{1.5cm}
+			
+			{\Huge \textbf{RAPPORT UNIVERSITAIRE}}
+			
+			\vspace{1.5cm}
+			
+			\fbox{
+				\begin{minipage}{0.85\textwidth}
+					\centering
+					\vspace{0.5cm}
+					{\LARGE \textbf{Intelligence artificielle,\\
+							éthique et droit d'auteur}}
+					\vspace{0.5cm}
+				\end{minipage}
+			}
+			
+			\vspace{1cm}
+			
+			{\large Présenté dans le cadre du module :}\\[0.3cm]
+			{\large Outils numérique,programmation collaborative et culture digitale }
+			
+			\vfill
+			
+			\noindent
+			\begin{minipage}[t]{0.48\textwidth}
+				\textbf{Réalisé par :}\\
+				Tfarrah Bouden\\
+				Rania Amellal\\
+				Khadija Esshaimy\\
+				Fadila Babadaih\\
+			\end{minipage}
+			\hfill
+			\begin{minipage}[t]{0.48\textwidth}
+				\raggedleft
+				\textbf{Encadré par :}\\
+				Pr. Ayoub Jibouni
+			\end{minipage}
+			\vfill
+			
+			{\large Année universitaire : 2026--2027}
+			
+		\end{center}
+		
+	\end{titlepage}
+	\newpage
+	\renewcommand{\contentsname}{\begin{center}
+			Table des matières
+	\end{center}}
+	\tableofcontents
+	\renewcommand{\cfttoctitlefont}
+	{\hfill\Large\bfseries}
+	
+	\renewcommand{\cftaftertoctitle}{\hfill}
+	\newpage
+	\chapter*{\begin{center}
+			Introduction générale
+	\end{center}}
+	\addcontentsline{toc}{chapter}{Introduction générale}
+	L'intelligence artificielle (IA) occupe aujourd'hui une place de plus en plus importante dans notre société. Grâce aux progrès technologiques, elle est devenue un outil essentiel dans plusieurs domaines, notamment l'éducation, la médecine, l'industrie, la communication et la création artistique. Les systèmes d'intelligence artificielle sont désormais capables d'analyser des données, de produire des textes, de générer des images et même de réaliser certaines tâches qui nécessitaient auparavant l'intervention humaine.
+	
+	Cependant, malgré les nombreuses opportunités qu'elle offre, l'évolution rapide de l'intelligence artificielle soulève plusieurs questions fondamentales, particulièrement sur le plan éthique et juridique. En effet, son utilisation peut entraîner des problèmes liés à la protection des données personnelles, à la transparence des algorithmes, aux biais discriminatoires et à la responsabilité des décisions automatisées.
+	
+	Par ailleurs, l'émergence des outils capables de générer automatiquement des œuvres artistiques, des textes, des musiques et d'autres contenus numériques remet en question les notions traditionnelles de création et de propriété intellectuelle. Une interrogation essentielle se pose alors : à qui appartiennent les contenus générés par l'intelligence artificielle ? Quel statut accorder aux œuvres créées par ces systèmes et comment protéger les droits des auteurs dont les productions peuvent être utilisées pour entraîner les modèles d'intelligence artificielle ?
+	
+	Face à ces enjeux, il devient nécessaire de réfléchir aux conditions d'un développement responsable de l'intelligence artificielle, tout en assurant le respect des droits fondamentaux et de la propriété intellectuelle.
+	
+	Ainsi, ce travail a pour objectif d'étudier les relations entre l'intelligence artificielle, l'éthique et le droit d'auteur, en mettant en évidence les opportunités, les risques et les défis associés à cette technologie.
+	
+	Pour traiter cette problématique, notre étude est organisée en quatre chapitres :
+	
+	- Les fondements de l'intelligence artificielle, consacré à la présentation de l'IA, à son évolution, à ses principales approches et à ses domaines d'application.
+	-  Les enjeux éthiques de l'intelligence artificielle, qui examine les principales questions éthiques liées à son utilisation, notamment la transparence, les biais, la protection des données et la responsabilité.
+	-  Intelligence artificielle et droit d'auteur, qui étudie les relations entre l'IA, la création de contenus et la protection des œuvres intellectuelles.
+	-  Régulation, défis et avenir de l'intelligence artificielle, consacré à l'étude des mécanismes de gouvernance et des principales réglementations internationales et européennes. Il aborde également les défis liés à l'intégration de l'intelligence artificielle au Maroc, le cadre juridique national et les perspectives locales, avant de proposer une synthèse et des recommandations en faveur d'une intelligence artificielle de confiance.
+	\newpage
+	
+	\input{Chapitres/chapitre1.tex}
+	\input{Chapitres/chapitre2.tex}
+	\input{Chapitres/chapitre3.tex}
+	\input{Chapitres/chapitre4.tex}
+	
+	\newpage
+	\chapter*{\begin{center}
+			Conclusion générale
+	\end{center}}
+	En conclusion, l’intelligence artificielle représente une avancée majeure qui transforme progressivement notre société et notre manière de vivre, de travailler et d’apprendre. Cependant, son développement soulève des questions éthiques importantes liées à la protection de la vie privée, à la sécurité des données, aux biais algorithmiques, à la transparence et à la responsabilité des décisions automatisées.
+	
+	Ainsi, l’enjeu n’est pas seulement de développer des systèmes d’intelligence artificielle toujours plus performants, mais également de veiller à ce qu’ils soient conçus et utilisés de manière responsable, équitable et respectueuse des valeurs humaines. Cela nécessite une collaboration entre les chercheurs, les ingénieurs, les entreprises, les gouvernements et les citoyens afin de mettre en place des règles et des principes éthiques adaptés.
+	
+\end{document}
